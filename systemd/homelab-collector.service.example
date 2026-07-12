@@ -1,0 +1,16 @@
+[Unit]
+Description=HomeLab Dashboard Collector v3
+After=network-online.target snap.lxd.daemon.service
+Wants=network-online.target
+[Service]
+Type=simple
+User=root
+Environment="PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin"
+Environment="DASHBOARD_STATUS=/var/lib/homelab-dashboard/status.json"
+Environment="LXC_BIN=/usr/sbin/lxc"
+Environment="DOCKER_LXD_INSTANCE=x07-Ubuntu-Portainer"
+ExecStart=/usr/bin/python3 /opt/homelab-dashboard/host-collector.py
+Restart=always
+RestartSec=3
+[Install]
+WantedBy=multi-user.target

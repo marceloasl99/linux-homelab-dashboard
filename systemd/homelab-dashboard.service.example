@@ -1,0 +1,18 @@
+[Unit]
+Description=HomeLab Web Dashboard
+After=network-online.target homelab-collector.service
+Wants=network-online.target
+Requires=homelab-collector.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/homelab-dashboard
+Environment=COLLECTOR_FILE=/var/lib/homelab-dashboard/status.json
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/homelab-dashboard/venv/bin/python /opt/homelab-dashboard/app.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
