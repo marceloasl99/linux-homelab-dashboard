@@ -38,6 +38,18 @@ This separation allows the dashboard to monitor the real host without giving the
 
 ---
 
+
+
+
+
+<img width="1920" height="1014" alt="photo_2026-07-12_18-23-13" src="https://github.com/user-attachments/assets/a138a0be-8471-4cda-9018-af047ed50b56" />
+<img width="1920" height="1014" alt="photo_2026-07-12_18-12-38" src="https://github.com/user-attachments/assets/12e98fc5-354a-434a-a21b-b0e18c782df8" />
+<img width="1920" height="1014" alt="photo_2026-07-12_18-12-38 (6)" src="https://github.com/user-attachments/assets/ac6b0d2a-03d2-4ed6-8ffa-1449e70fde72" />
+<img width="1920" height="1014" alt="photo_2026-07-12_18-12-38 (5)" src="https://github.com/user-attachments/assets/d2685ecf-6ac6-4564-bd78-d5bef093a9da" />
+<img width="1920" height="1014" alt="photo_2026-07-12_18-12-38 (4)" src="https://github.com/user-attachments/assets/128c3960-ef68-46e9-8757-62e9713127b5" />
+<img width="1920" height="1014" alt="photo_2026-07-12_18-12-38 (3)" src="https://github.com/user-attachments/assets/9a720afb-6974-4e1e-a9f6-092a1c56cf01" />
+<img width="1920" height="1014" alt="photo_2026-07-12_18-12-38 (2)" src="https://github.com/user-attachments/assets/65a7869a-16ff-4718-a624-dac9394fbb26" />
+
 ## ✨ Main Features
 
 ### 🖥️ Host Monitoring
