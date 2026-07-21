@@ -294,7 +294,7 @@ sudo apt install -y python3 python3-venv python3-pip curl
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USER/YOUR-REPOSITORY.git
+git clone https://github.com/marceloasl99/YOUR-REPOSITORY.git
 cd YOUR-REPOSITORY
 ```
 
